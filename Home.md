@@ -2,6 +2,12 @@ Welcome to the ocean_ice_evaluation wiki!
 
 candidates is the directory for submitting tools for someone else to check and confirm works. [[How to contribute|howto]]
 
+Metrics:
+
+Dataflow tools:
+* WCOSS
+* RDHPCS
+
 Candidates:
 * [[integrals]]
 * [[viirs_ist_conc_composite]]
